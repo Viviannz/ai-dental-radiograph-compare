@@ -1,0 +1,606 @@
+{
+  "_about": "Data for AI Dental Radiograph Compare. 'checked' is the date the data was last verified. 'tools' is one entry per product; 'mhra' is the MHRA PARD register result per tool id.",
+  "checked": "1 Dec 2026",
+  "tools": [
+    {
+      "id": "becertain",
+      "name": "Dental i",
+      "brand": "BeCertain",
+      "company": "BeCertain Ltd · King's College London spin-out",
+      "country": "UK",
+      "web": "https://becertain.ai",
+      "uk": "yes",
+      "ukNote": "UK company, sold in the UK. On the MHRA register as a Class I device.",
+      "reg": "No FDA or EU approval found.",
+      "price": "£83.25 + VAT a month, or £999 + VAT a year",
+      "priceShort": "£83.25/month",
+      "gbp": 83.25,
+      "trial": "14 days",
+      "xr": [
+        "bw",
+        "pa"
+      ],
+      "findings": "11 pathologies including caries, bone loss, periapical infection and defective restorations, each with a certainty score.",
+      "integ": "Works in the browser: drag and drop or screen capture. Integrations only on the enterprise plan.",
+      "pms": [],
+      "itero": false,
+      "browser": true,
+      "overlays": true,
+      "reports": "Drafts radiograph reports in your own writing style and templates. Universal, FDI or Palmer notation.",
+      "reportsStrong": true,
+      "enterprise": true,
+      "ev": {
+        "l": "related",
+        "t": "An NIHR-funded Surrey/KCL reader study (ISPOR Europe 2026) found AI raised caries sensitivity from 53% to 74%. Not confirmed to be the commercial product.",
+        "u": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-2-5/ai-assisted-dental-caries-detection-with-radiography-an-early-economic-evaluation-in-england"
+      },
+      "data": "Says uploaded patient data is not stored. No published DPA, hosting location or training-use terms found.",
+      "best": "UK practices wanting a low-cost, UK-built check on bitewings and periapicals, with reports drafted for them.",
+      "news": "Launched “Dental i” at the Dentistry Show London, Oct 2026. £1.7m pre-seed, July 2026. NIHR i4i award.",
+      "src": [
+        "https://becertain.ai",
+        "https://uk.dental-tribune.com/news/university-spin-out-raises-funds-for-ai-driven-dental-diagnostics-tool/",
+        "https://www.kcl.ac.uk/news/dentists-could-soon-have-a-new-ai-co-pilot-to-detect-tooth-decay"
+      ]
+    },
+    {
+      "id": "pearl",
+      "name": "Second Opinion",
+      "brand": "Pearl",
+      "company": "Pearl Inc.",
+      "country": "USA",
+      "web": "https://hellopearl.com/products/second-opinion",
+      "uk": "yes",
+      "ukNote": "Sold in the UK inside Software of Excellence EXACT since May 2024, and powers Dentally Vision AI. On the MHRA register as Class IIa.",
+      "reg": "EU MDR Class IIa (2023). Several FDA clearances, including panoramic in Dec 2025.",
+      "price": "Quote only. Review sites list about $299 a month per location (unverified).",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "First month free (time-limited offer on Pearl's site)",
+      "xr": [
+        "bw",
+        "pa",
+        "opg"
+      ],
+      "findings": "Up to 18 findings per image: early and advanced caries, bone loss in mm, calculus, periapical radiolucency, defective margins, widened PDL, impactions, restorations.",
+      "integ": "Built into SOE EXACT and Dentally in the UK, and into Citodent VisiQuick imaging. 40+ imaging and practice systems, including DEXIS, Carestream, Romexis and Sidexis. Standalone web app too.",
+      "pms": [
+        "exact",
+        "dentally"
+      ],
+      "itero": false,
+      "browser": true,
+      "overlays": true,
+      "reports": "Colour overlays, % involvement per tooth, side-by-side progression, take-home patient reports.",
+      "reportsStrong": false,
+      "enterprise": true,
+      "ev": {
+        "l": "reader",
+        "t": "FDA reader study (21 dentists, 330 images): a small but significant gain in caries detection with AI. A 2025 review found few peer-reviewed studies of Pearl's modules.",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775797"
+      },
+      "data": "Terms on whether your images train its AI were not found. Ask before signing.",
+      "best": "UK practices on EXACT or Dentally that want AI inside the software they already use.",
+      "news": "Panoramic FDA clearance, Dec 2025. Continued UK push through Software of Excellence.",
+      "src": [
+        "https://hellopearl.com/products/second-opinion",
+        "https://softwareofexcellence.com/en-gb/solutions/practice-growth/pearl-ai",
+        "https://hellopearl.com/news/pearl-expands-dental-ai-capabilities-with-fda-clearance-for-panoramic-x-rays"
+      ]
+    },
+    {
+      "id": "align",
+      "name": "X-ray Insights",
+      "brand": "Align",
+      "company": "Align Technology (formerly dentalXrai Pro, Berlin)",
+      "country": "USA / Germany",
+      "web": "https://www.alignxrayinsights.com",
+      "uk": "yes",
+      "ukNote": "Launched in the UK and EU in March 2025. Align states UK regulatory clearance.",
+      "reg": "CE-marked medical device (class not confirmed). Not FDA cleared.",
+      "price": "£136 a month (Basic, manual upload), £161 (Pro, pulls images from your server), £145 (with iTero). Per user or per site not stated.",
+      "priceShort": "£136/month",
+      "gbp": 136,
+      "trial": "60 days, or 90 days on the iTero plan",
+      "xr": [
+        "bw",
+        "pa",
+        "opg"
+      ],
+      "findings": "Caries, periapical radiolucencies, periodontal bone loss and more; detections vary by market. Tooth charting.",
+      "integ": "Browser, desktop or tablet. Links to iTero scanners and MyiTero. Pro plan pulls images automatically from your server. UK practice software not named.",
+      "pms": [],
+      "itero": true,
+      "browser": true,
+      "overlays": true,
+      "reports": "Colour-coded annotations, interactive tooth chart, reports after you confirm the findings.",
+      "reportsStrong": true,
+      "enterprise": false,
+      "ev": {
+        "l": "peer",
+        "t": "A randomised crossover trial of the predecessor dentalXrai Pro (22 dentists, bitewings) found AI raised enamel caries detection, and led to more invasive treatment choices.",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/34656656/"
+      },
+      "data": "No published data terms found.",
+      "best": "Practices with an iTero scanner, or anyone who wants a published UK price and a long free trial.",
+      "news": "Rebranded from dentalXrai Pro and launched in the UK, March 2025. iTero integration rolling out.",
+      "src": [
+        "https://www.alignxrayinsights.com/pricing",
+        "https://www.alignxrayinsights.com/?redirect_src=dentalxrai",
+        "https://www.silicon.co.uk/press-release/align-technology-launches-align-x-ray-insights-an-ai-computer-aided-detection-software-in-the-european-union-and-united-kingdom"
+      ]
+    },
+    {
+      "id": "diagnocat",
+      "name": "Diagnocat",
+      "brand": "",
+      "company": "Diagnocat",
+      "country": "USA (FDA applicant in Miami)",
+      "web": "https://diagnocat.com",
+      "uk": "yes",
+      "ukNote": "Announced UK sales approval Dec 2023. UK user manual cites UK MDR 2002. Has a UK site.",
+      "reg": "CE under EU MDR (class not confirmed). FDA 510(k) K252934, Jan 2026.",
+      "price": "Priced in euros: 2D Lite €499 a year (1,500 reports), 2D + CBCT €990 a year. Card payment. No GBP price published.",
+      "priceShort": "€499/year",
+      "gbp": null,
+      "eur": true,
+      "trial": "No free trial; free demo on your own cases",
+      "xr": [
+        "bw",
+        "pa",
+        "opg",
+        "cbct"
+      ],
+      "findings": "Vendor says 40+ conditions on 2D and 60+ on CBCT. Tooth numbering, CBCT segmentation, implant and ortho reports.",
+      "integ": "Cloud upload in the browser. Imaging links include Romexis, Dexis, Carestream, Schick and VixWin. No UK practice software named.",
+      "pms": [],
+      "itero": false,
+      "browser": true,
+      "overlays": true,
+      "reports": "Radiological reports and printable patient-friendly reports for CBCT, OPG and intraoral.",
+      "reportsStrong": true,
+      "enterprise": false,
+      "ev": {
+        "l": "peer",
+        "t": "Sci Rep 2021 (CBCT, 24 dentists): aided sensitivity 85% vs 77% unaided. Several authors work for Diagnocat.",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/34294759/"
+      },
+      "data": "Shows a SOC 2 Type II badge. Hosting location and training-use terms not checked.",
+      "best": "Practices that take CBCT and want 2D plus 3D reports at a published price.",
+      "news": "FDA clearance and US launch, Oct 2025 to Jan 2026.",
+      "src": [
+        "https://diagnocat.com/en/subscribe",
+        "https://diagnocat.com/en/news/usa-launch",
+        "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K252934"
+      ]
+    },
+    {
+      "id": "assistdent",
+      "name": "AssistDent",
+      "brand": "",
+      "company": "Manchester Imaging Ltd · University of Manchester spin-off",
+      "country": "UK",
+      "web": null,
+      "uk": "yes",
+      "ukNote": "UK-developed and used in UK practices and dental schools. On the MHRA register as Class I.",
+      "reg": "Described as a CE-marked software medical device (class not stated).",
+      "price": "Quote only. Early adopters get a locked price with inflation-only rises.",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "Not stated",
+      "xr": [
+        "bw"
+      ],
+      "findings": "One job: prompts for early enamel caries between teeth on bitewings.",
+      "integ": "Not specified.",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": null,
+      "reports": "Not stated.",
+      "reportsStrong": false,
+      "enterprise": false,
+      "ev": {
+        "l": "peer",
+        "t": "ADEPT study (BDJ): dentists using AI found 76% of enamel caries vs 44% without, on 24 bitewings.",
+        "u": null
+      },
+      "data": "No published data terms found.",
+      "best": "Prevention-led practices that want help spotting early proximal caries and nothing else.",
+      "news": "No 2025–2026 news found. Clyde Munro pilot in Scotland, 2022.",
+      "src": [
+        "https://www.dental-tribune.com/news/dentists-across-scotland-are-testing-ai-program-that-can-identify-dental-caries/"
+      ]
+    },
+    {
+      "id": "durr",
+      "name": "VistaSoft AID",
+      "brand": "Dürr",
+      "company": "Dürr Dental SE · UK office in Kettering",
+      "country": "Germany",
+      "web": "https://www.duerrdental.com/en/GB/products/software/imaging/vistasoft-aid/",
+      "uk": "yes",
+      "ukNote": "Dürr lists the UK as a market. You subscribe inside VistaSoft 4 or on the VistaSoft portal. Dürr Dental (Products) UK Ltd supports it.",
+      "reg": "No FDA clearance found. EU class not stated on Dürr's pages.",
+      "price": "€19.99 a month including tax, as an add-on to VistaSoft 4 (EU portal price). No GBP price published.",
+      "priceShort": "€19.99/month",
+      "gbp": null,
+      "eur": true,
+      "trial": "30 days",
+      "xr": [
+        "bw",
+        "pa"
+      ],
+      "findings": "Suspected caries only, on intraoral radiographs (Dürr doesn't specify bitewing or periapical). More findings are planned.",
+      "integ": "Built into Dürr's VistaSoft 4 imaging software (VistaScan, VistaPano). Not a browser tool; you need VistaSoft 4.0 or later.",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": true,
+      "reports": "Coloured outlines on each suspected lesion, with a confidence score and a sensitivity slider. No written report.",
+      "reportsStrong": false,
+      "enterprise": false,
+      "ev": {
+        "l": "vendor",
+        "t": "Vendor claims only. No accuracy figures or studies found.",
+        "u": null
+      },
+      "data": "Images are anonymised and sent encrypted to servers in Frankfurt. Dürr says they aren't used to train its AI without express consent.",
+      "best": "Practices already on Dürr VistaScan or VistaSoft 4 that want cheap caries highlighting built in.",
+      "news": "VistaSoft 4.0 with AI launched Oct 2025. Registered with the MHRA as Class IIa, Apr 2026.",
+      "src": [
+        "https://www.duerrdental.com/en/GB/products/software/imaging/vistasoft-aid/",
+        "https://portal.vistasoft.com/products/vs-aid",
+        "https://dentistry.co.uk/2025/09/10/what-can-an-ai-optimised-workflow-do-for-you/"
+      ]
+    },
+    {
+      "id": "overjet",
+      "name": "Overjet",
+      "brand": "",
+      "company": "Overjet, Inc.",
+      "country": "USA",
+      "web": "https://www.overjet.com",
+      "uk": "unclear",
+      "ukNote": "On the MHRA register and rolled out across mydentist (500+ UK practices) in Feb 2026. No public sign-up route for single practices found.",
+      "reg": "About 10 FDA clearances, including CBCT (Dec 2025). No EU approval found.",
+      "price": "Quote only (enterprise).",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "“Try for free” link; terms not stated",
+      "xr": [
+        "bw",
+        "pa",
+        "opg",
+        "cbct"
+      ],
+      "findings": "Caries, calculus, bone levels measured in mm, periapical radiolucencies, anatomy, existing restorations.",
+      "integ": "Integrated with mydentist's systems (not named). No named UK practice software.",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": true,
+      "reports": "Real-time annotations, auto charting, group analytics.",
+      "reportsStrong": false,
+      "enterprise": true,
+      "ev": {
+        "l": "reader",
+        "t": "FDA reader study for Caries Assist (13 dentists, 352 images). A 2025 review found no peer-reviewed studies of its modules.",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775797"
+      },
+      "data": "Its DPA lets Overjet use data to develop its AI as an independent controller, with transfer to the US. It also sells claims-review AI to insurers.",
+      "best": "Large UK groups doing enterprise deals.",
+      "news": "mydentist UK rollout, Feb 2026. CBCT clearance, Dec 2025.",
+      "src": [
+        "https://www.overjet.com/blog/overjet-partners-with-mydentist-on-largest-dental-ai-rollout-in-uk-dentistry",
+        "https://www.overjet.com/dpa"
+      ]
+    },
+    {
+      "id": "allisone",
+      "name": "Allisone",
+      "brand": "",
+      "company": "Allisone Technologies",
+      "country": "France",
+      "web": "https://www.allisone.ai",
+      "uk": "unclear",
+      "ukNote": "On the MHRA register, but no UK launch or distributor found.",
+      "reg": "EU MDR Class IIa (Feb 2026).",
+      "price": "Quote only.",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "No free trial listed (unverified)",
+      "xr": [
+        "opg"
+      ],
+      "findings": "Colour-coded anatomy, tooth numbering, anomaly flags, implant identification. Other radiograph types not confirmed.",
+      "integ": "Connects to imaging and practice software (not named). Runs on any device.",
+      "pms": [],
+      "itero": false,
+      "browser": true,
+      "overlays": true,
+      "reports": "Automatic consultation reports with annotated radiograph, radiological report and patient education sheets.",
+      "reportsStrong": true,
+      "enterprise": false,
+      "ev": {
+        "l": "vendor",
+        "t": "Vendor claims only.",
+        "u": null
+      },
+      "data": "No published data terms found.",
+      "best": "Case acceptance on OPGs in France and Spain. UK fit not yet proven.",
+      "news": "Class IIa CE marking, Feb 2026.",
+      "src": [
+        "https://en.allisone.ai/blog/allisone-ai-obtient-son-marquage-ce-en-tant-que-dispositif-medical-classe-iia"
+      ]
+    },
+    {
+      "id": "craniocatch",
+      "name": "CranioCatch",
+      "brand": "",
+      "company": "CranioCatch",
+      "country": "Turkey",
+      "web": "https://craniocatch.com",
+      "uk": "unclear",
+      "ukNote": "No UK registration or distributor found.",
+      "reg": "No regulatory status found.",
+      "price": "Not published. Review sites list from US$100, usage-based (unverified).",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "Review sites list a free trial (unverified)",
+      "xr": [
+        "bw",
+        "pa",
+        "opg",
+        "cbct"
+      ],
+      "findings": "Tooth detection and numbering, restorations, radiographic findings. No count given.",
+      "integ": "Cloud-based standalone platform.",
+      "pms": [],
+      "itero": false,
+      "browser": true,
+      "overlays": null,
+      "reports": "Not stated.",
+      "reportsStrong": false,
+      "enterprise": false,
+      "ev": {
+        "l": "related",
+        "t": "Its models appear in many academic papers, mostly by founders and affiliates. No independent clinical study found.",
+        "u": null
+      },
+      "data": "No published data terms found.",
+      "best": "Research and academic users. Not a clear UK buy today.",
+      "news": "None found.",
+      "src": [
+        "https://www.softwareadvice.co.uk/software/440652/craniocatch-clinic"
+      ]
+    },
+    {
+      "id": "videa",
+      "name": "Videa Dental AI",
+      "brand": "",
+      "company": "VideaHealth, Inc.",
+      "country": "USA",
+      "web": "https://www.videa.ai",
+      "uk": "unclear",
+      "ukNote": "On the MHRA register since May 2025, but no UK sales route or customers found.",
+      "reg": "FDA K251002 (Sep 2025): bitewing, periapical and panoramic, ages 3+.",
+      "price": "Quote only.",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "Not stated",
+      "xr": [
+        "bw",
+        "pa",
+        "opg"
+      ],
+      "findings": "30+ algorithms: caries (including children from age 3), calculus, bone levels, periapical radiolucency, attrition, chipped teeth, restoration defects.",
+      "integ": "Sold as Dentrix Detect AI inside Dentrix Ascend (US).",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": null,
+      "reports": "Detections in the image viewer. Also voice notes and insurance-claim tools.",
+      "reportsStrong": false,
+      "enterprise": true,
+      "ev": {
+        "l": "reader",
+        "t": "FDA reader study (20 dentists, 378 images): a significant gain for caries and periapical radiolucency only.",
+        "u": "https://fda.innolitics.com/device/K251002"
+      },
+      "data": "No published data terms found.",
+      "best": "US Dentrix users and groups.",
+      "news": "$40M Series B, Jan 2025. New FDA clearance, Sep 2025.",
+      "src": [
+        "https://www.videa.ai",
+        "https://fda.innolitics.com/device/K251002"
+      ]
+    },
+    {
+      "id": "dentiai",
+      "name": "Denti.AI",
+      "brand": "",
+      "company": "Denti.AI Technology Inc.",
+      "country": "USA / Canada",
+      "web": "https://www.denti.ai",
+      "uk": "no",
+      "ukNote": "No UK presence found. US and Canada only.",
+      "reg": "FDA clearances for Auto-Chart (2022) and Detect (2023). Health Canada licence.",
+      "price": "Quote only.",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "Not stated",
+      "xr": [
+        "bw",
+        "pa",
+        "opg"
+      ],
+      "findings": "Caries, periapical radiolucencies, bone levels. Auto-charts restorations, crowns, implants, root fillings and missing teeth.",
+      "integ": "Dentrix, Eaglesoft, Open Dental, CareStack, Curve and other US/Canadian systems. No UK systems.",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": null,
+      "reports": "Auto-charting, patient reports, voice perio charting, AI scribe.",
+      "reportsStrong": true,
+      "enterprise": false,
+      "ev": {
+        "l": "vendor",
+        "t": "Vendor claims only.",
+        "u": null
+      },
+      "data": "No published data terms found.",
+      "best": "US and Canadian practices wanting auto-charting plus voice perio.",
+      "news": "No 2025–2026 clearances or funding found.",
+      "src": [
+        "https://www.denti.ai"
+      ]
+    },
+    {
+      "id": "bdx",
+      "name": "Better Diagnostics",
+      "brand": "",
+      "company": "Better Diagnostics AI Corp.",
+      "country": "USA",
+      "web": "https://betterdiagnostics.ai",
+      "uk": "no",
+      "ukNote": "No UK presence found. US, Canada (beta) and Asia-Pacific.",
+      "reg": "FDA K241725 (caries, Mar 2025) and K260851 (bone levels and more, Jul 2026).",
+      "price": "$149 a month per location through Open Dental (US).",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "Not stated",
+      "xr": [
+        "bw",
+        "pa"
+      ],
+      "findings": "Caries, bone levels, calculus, marginal discrepancy, periapical radiolucency, restorations.",
+      "integ": "Open Dental imaging module (US). Dentaltap in Asia-Pacific.",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": null,
+      "reports": "Layered annotations filterable by pathology.",
+      "reportsStrong": false,
+      "enterprise": false,
+      "ev": {
+        "l": "reader",
+        "t": "FDA reader study (29 dentists): accuracy score rose from 0.81 to 0.85 with AI.",
+        "u": "https://fda.innolitics.com/device/K241725"
+      },
+      "data": "Open Dental route needs a US HIPAA agreement. No other terms found.",
+      "best": "Budget US practices on Open Dental.",
+      "news": "Second FDA clearance, Jul 2026.",
+      "src": [
+        "https://fda.innolitics.com/device/K241725",
+        "https://opendental.com/site/betterdiagnostics.html"
+      ]
+    },
+    {
+      "id": "velmeni",
+      "name": "VELMENI",
+      "brand": "",
+      "company": "VELMENI Inc.",
+      "country": "USA",
+      "web": "https://www.velmeni.ai",
+      "uk": "unclear",
+      "ukNote": "On the MHRA register since Mar 2025, but no UK sales route or customers found.",
+      "reg": "FDA clearance for 2D (2024); CBCT clearance reported (date unverified).",
+      "price": "Quote only.",
+      "priceShort": null,
+      "gbp": null,
+      "trial": "Not stated",
+      "xr": [
+        "bw",
+        "pa",
+        "opg",
+        "cbct"
+      ],
+      "findings": "Caries, fillings, crowns and bridges, implants; CBCT for implant, endo, ortho and airway review. All unverified: the vendor site couldn't be opened.",
+      "integ": "Not found.",
+      "pms": [],
+      "itero": false,
+      "browser": false,
+      "overlays": null,
+      "reports": "Not found.",
+      "reportsStrong": false,
+      "enterprise": false,
+      "ev": {
+        "l": "vendor",
+        "t": "Vendor claims only.",
+        "u": null
+      },
+      "data": "No published data terms found.",
+      "best": "US practices wanting 2D and CBCT from one vendor.",
+      "news": "CBCT clearance reported (year unverified).",
+      "src": []
+    }
+  ],
+  "mhra": {
+    "becertain": {
+      "on": true,
+      "cls": "Class I",
+      "what": "“Dental i” registered 26 Aug 2026 as dental assessment support radiology software. Also “Dx Annotator” (Class I, Jul 2026). Manufacturer BeCertain Ltd, London."
+    },
+    "pearl": {
+      "on": true,
+      "cls": "Class IIa",
+      "what": "“Second Opinion” registered as radiology image processing software. Manufacturer Pearl, Inc., on the register since Jun 2023."
+    },
+    "align": {
+      "on": true,
+      "cls": "Class I",
+      "what": "Registered as “dentalXrai Pro”, trade names X-ray Insights and AI Insights, Sep 2024. Manufacturer dentalXrai GmbH (Align)."
+    },
+    "diagnocat": {
+      "on": true,
+      "cls": "Class I",
+      "what": "“Diagnocat AI” registered Nov 2022 as dental X-ray application software. Manufacturer DGNCT LLC."
+    },
+    "assistdent": {
+      "on": true,
+      "cls": "Class I",
+      "what": "“AssistDent” registered Jun 2022 as dental X-ray interpretive software. Manufacturer Manchester Imaging Ltd."
+    },
+    "durr": {
+      "on": true,
+      "cls": "Class IIa",
+      "what": "“VistaSoft AID Caries Detection 1.0” registered 2 Apr 2026 as dental X-ray interpretive software. Manufacturer Dürr Dental SE."
+    },
+    "overjet": {
+      "on": true,
+      "cls": "Class I",
+      "what": "Caries, Calculus, Periapical, Charting and Dental Assist modules registered 2022–2024 (Class I). Iris imaging system registered Jul 2026 (Class IIa)."
+    },
+    "allisone": {
+      "on": true,
+      "cls": "Class IIa",
+      "what": "“Allisone AI” registered Class I in Nov 2024 and Class IIa in Feb 2026."
+    },
+    "craniocatch": {
+      "on": false,
+      "cls": null,
+      "what": "Not found on the MHRA register."
+    },
+    "videa": {
+      "on": true,
+      "cls": "Class I",
+      "what": "“Videa Dental AI” (Class I) and “Videa Perio Assist” (Class IIa) registered May 2025."
+    },
+    "dentiai": {
+      "on": false,
+      "cls": null,
+      "what": "Not found on the MHRA register."
+    },
+    "bdx": {
+      "on": false,
+      "cls": null,
+      "what": "Not found on the MHRA register."
+    },
+    "velmeni": {
+      "on": true,
+      "cls": "Class I",
+      "what": "“VELMENI for Dentists” registered Mar 2025 as dental X-ray application software."
+    }
+  }
+}
