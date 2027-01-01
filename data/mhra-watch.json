@@ -1,0 +1,43 @@
+{
+  "searched": "2027-01-01",
+  "deviceNames": [
+    "Dental x-ray image interpretive software"
+  ],
+  "manufacturers": {
+    "ALLISONE TECHNOLOGIES SAS": [
+      "Class I",
+      "Class IIa"
+    ],
+    "BeCertain Ltd.": [
+      "Class I"
+    ],
+    "Citodent Imaging B.V.": [
+      "Class I"
+    ],
+    "Corilus NV": [
+      "Class IIa"
+    ],
+    "DURR DENTAL SE": [
+      "Class IIa"
+    ],
+    "Infomed Software, S.L.": [
+      "Class IIa"
+    ],
+    "Ivy AI Solutions Limited": [
+      "Class I"
+    ],
+    "Manchester Imaging Limited": [
+      "Class I"
+    ],
+    "Overjet, Inc.": [
+      "Class I"
+    ],
+    "VideaHealth Inc.": [
+      "Class I",
+      "Class IIa"
+    ],
+    "dentalXrai GmbH": [
+      "Class I"
+    ]
+  }
+}
